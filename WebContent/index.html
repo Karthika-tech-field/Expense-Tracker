@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Manage Your Money Smartly</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #2563eb 0%, #16a34a 100%);
+            display: flex;
+            align-items: center;
+            color: #fff;
+        }
+        .hero h1 { font-weight: 800; font-size: 2.8rem; }
+        .feature-icon {
+            width: 56px; height: 56px;
+            background: #eaf2ff;
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.6rem; color: #2563eb; margin-bottom: 12px;
+        }
+        .feature-card {
+            background: #fff; border-radius: 14px; padding: 24px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+            transition: transform 0.2s ease;
+        }
+        .feature-card:hover { transform: translateY(-6px); }
+    </style>
+</head>
+<body>
+
+    <!-- ============== HERO SECTION ============== -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1>Take Control of Your <span style="color:#bbf7d0;">Finances</span></h1>
+                    <p class="lead mt-3 mb-4">
+                        Track your daily income and expenses, view insightful reports,
+                        and reach your financial goals — all in one simple dashboard.
+                    </p>
+                    <a href="jsp/register.jsp" class="btn btn-light btn-lg me-2 fw-bold">Get Started Free</a>
+                    <a href="jsp/login.jsp" class="btn btn-outline-light btn-lg fw-bold">Login</a>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block text-center">
+                    <i class="bi bi-wallet2" style="font-size: 12rem; opacity: 0.85;">&#128176;</i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== FEATURES SECTION ============== -->
+    <section class="py-5" style="background: #f4f7fb;">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Why Use Expense Tracker?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">&#128202;</div>
+                        <h5 class="fw-bold">Visual Dashboard</h5>
+                        <p class="text-muted">See your total income, expenses, and balance at a glance with colorful summary cards.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">&#128181;</div>
+                        <h5 class="fw-bold">Easy Tracking</h5>
+                        <p class="text-muted">Quickly add, edit, and categorize your income and expenses with simple forms.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">&#128200;</div>
+                        <h5 class="fw-bold">Smart Reports</h5>
+                        <p class="text-muted">Get monthly summaries, highest/lowest expenses, and recent transaction history.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-muted">
+        &copy; 2026 Expense Tracker | College Mini Project
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

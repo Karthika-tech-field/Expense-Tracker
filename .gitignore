@@ -1,0 +1,10 @@
+# Compiled class files
+/WebContent/WEB-INF/classes/
+
+# Log files
+*.log
+
+# OS-specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
